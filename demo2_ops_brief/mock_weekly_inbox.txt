@@ -1,0 +1,23 @@
+--- ITEM 1 (EMAIL INQUIRY - MON) ---
+From: jordan.vance@example-client.test
+Subject: Quote for office repainting next month
+Body: Hi, we have a 2,400 sq ft studio in South Seattle and need interior walls repainted before Dec 18. Can someone walk the space this Thursday morning? Budget is flexible if you can hit our deadline.
+
+--- ITEM 2 (VENDOR INVOICE - TUE) ---
+Vendor: Soundline Equipment Rental (Dummy Invoice #INV-8841)
+Line Items:
+- Scissor Lift Rental (3 days @ $145/day) = $435.00
+- Delivery & Pickup Fee = $120.00
+- Fuel Surcharge (billed twice by mistake) = $45.00 + $45.00
+Stated Invoice Total: $645.00 | Due Date: Friday
+
+--- ITEM 3 (VOICEMAIL TRANSCRIPT - WED) ---
+Caller: Samira Patel (555-019-2834)
+Transcript: "Hey, following up on the estimate you sent two weeks ago for the patio pavers. Ready to put down the deposit if we can get on the January schedule. Call me back after 3 PM."
+
+--- ITEM 4 (WEBSITE FORM - THU) ---
+Name: Chris Mercer | Service: Emergency pipe leak check | Address: 400 Fake Ave, Tacoma
+Notes: Water dripping under breakroom sink, shutoff valve is tight. Need someone today if possible.
+
+--- ITEM 5 (WEEKLY METRICS LOG - FRI) ---
+Jobs Completed: 11 | Gross Revenue: $14,800 | Material/Sub Costs: $5,100 | Open Unpaid Invoices: 3 ($4,250 total, 1 overdue by 12 days)

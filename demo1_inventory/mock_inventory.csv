@@ -1,0 +1,7 @@
+sku,item_name,category,on_hand,reorder_point,last_unit_cost,primary_vendor
+SKU-101,12oz Compostable Cups (500ct),Packaging,4,10,38.00,Cascade Paper Supply
+SKU-102,Espresso Whole Bean (5lb),Coffee,12,8,54.00,Puget Roasters
+SKU-103,Oat Milk Barista Case (12ct),Dairy/Alt,3,12,26.50,Northwest Food Dist
+SKU-104,Thermal Receipt Rolls (50ct),POS Supplies,18,6,42.00,Cascade Paper Supply
+SKU-105,Sanitizer Concentrate (1gal),Cleaning,2,5,19.00,Sound Janitorial
+SKU-106,Kraft Takeout Boxes (200ct),Packaging,9,10,31.00,Cascade Paper Supply
