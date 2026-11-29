@@ -1,11 +1,18 @@
 # OpenWorks Sanitized Workflow Demos
 
-Self-contained small-business workflow prototypes built with synthetic data, fail-loud validation, and human-in-the-loop approval before any external message is sent or order/payment is executed.
+Practical, easy-to-audit AI workflows designed for small-business owners who want to save hours each week **without risking customer data leaks or AI math mistakes**.
 
-## Structure
-- `demo1_inventory/`: Validates inventory and vendor quote CSVs, flags low stock and price spikes, compares backup vendors, includes unit tests (`test_stock_watch.py`), and provides `sample_output.md`.
-- `demo2_ops_brief/`: Runs deterministic numeric checks (`triage_audit.py`) on sample weekly items, pairs with structured triage prompts, and provides `sample_output.md`.
-- `ARCHITECTURE_AND_SAFETY.md`: Covers deterministic-vs.-AI division of labor, data/safety guardrails, and the 15-minute community session plan.
+### Why These Workflows Are Built This Way (In Plain English)
+* **Zero Customer Data Exposure:** Built and tested exclusively with realistic fake (synthetic) numbers—never real customer names, logins, or live bank records.
+* **No AI Guessing on Math:** Everyday calculators handle the numbers (inventory counts, vendor price jumps, weekly totals) with 100% accuracy. AI is used strictly to organize notes and draft plain-English summaries.
+* **Human Approval First:** Nothing is ever emailed, ordered, or paid automatically—the business owner reviews a clean summary and decides what happens next.
 
-## Quick Verification
+---
+
+### What's Inside
+* **`demo1_inventory/` (No-Guesswork Inventory & Vendor Check):** Checks supply levels and vendor quotes, flags low stock or sudden price spikes, compares backup suppliers, and includes automated self-checks (`test_stock_watch.py`) plus an example report (`sample_output.md`).
+* **`demo2_ops_brief/` (Weekly Operations & Inbox Brief):** Double-checks weekly numbers (`triage_audit.py`), pairs with step-by-step sorting prompts, and produces a clean morning action brief (`sample_output.md`).
+* **`ARCHITECTURE_AND_SAFETY.md`:** Plain-English guide covering how we separate math from AI, protect private business data, and run a 15-minute beginner workshop.
+
+### Quick Verification
 Run `python3 -m unittest -v` and `python3 stock_watch.py` inside `demo1_inventory`, then run `python3 triage_audit.py` inside `demo2_ops_brief`.
